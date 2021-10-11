@@ -31,8 +31,11 @@ VMware 6.5 running on HP N54L as hypervisor on which to install Windows Server 2
 
 ## Home network:
 `Default Gateway = 192.168.0.1
+
 VMware management = 192.168.0.11
+
 Windows Server = 192.168.0.12
+
 Raspberry Pi = 192.168.0.13`
 
 
