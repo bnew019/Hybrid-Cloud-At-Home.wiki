@@ -12,6 +12,9 @@ Resources:
 4GB RAM
 32GB HDD
 
+Install:
+Windows Server 2022 Standard Evaluation (Desktop Experience) x64 8/7/2021
+
 
 # Raspberry Pi:
 
