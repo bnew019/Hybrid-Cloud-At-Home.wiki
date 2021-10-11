@@ -23,6 +23,19 @@ https://www.raspberrypi.org/%20downloads/
 
 Before first boot, add a file named "ssh" to the /boot/ partition to enable SSH connections on first start.
 
+Run first boot installs:
+`ssh -l pi 192.1268.0.13`
+default password = raspberry
+
+Update IP address if required:
+`sudo nano /etc/dhcpcd.conf`
+
+At the bottom, add the following lines, replacing the emboldened names with your own network details:
+`interface wlan0
+static ip_address=192.168.0.13/24
+static routers=192.168.0.1
+static domain_name_servers=192.168.0.1`
+
 
 
 # VMware:
@@ -41,4 +54,4 @@ Windows Server = 192.168.0.12
 
 Raspberry Pi = 192.168.0.13
 
-
+Subnet = 255.255.0.0
