@@ -31,11 +31,12 @@ Update IP address if required:
 `sudo nano /etc/dhcpcd.conf`
 
 At the bottom, add the following lines, replacing the emboldened names with your own network details:
-``interface wlan0
+
+```interface wlan0
 static ip_address=192.168.0.13/24
 static routers=192.168.0.1
-static domain_name_servers=192.168.0.1``
-
+static domain_name_servers=192.168.0.1
+```
 
 
 # VMware:
