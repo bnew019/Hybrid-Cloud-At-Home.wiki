@@ -10,7 +10,7 @@ Transfer to VMware data store and use to create a new VM
 Resources:
 1 VCPU
 4GB RAM
-30GB HDD
+32GB HDD
 
 
 # Raspberry Pi:
@@ -24,7 +24,7 @@ Before first boot, add a file named "ssh" to the /boot/ partition to enable SSH 
 
 # VMware:
 
-VMware 6.5 running on HP N54L as hypervisor on which to install Windows Server 2022
+VMware ESXi 6.5 running on HP N54L as hypervisor on which to install Windows Server 2022
 
 
 # Networking:
