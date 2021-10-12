@@ -52,6 +52,17 @@ static domain_name_servers=192.168.0.1
 `sudo raspi-config`
 Update Locale settings etc
 Enable VNC Viewer interface
+Enable SSH interface if its not already
+
+
+## Set up the Azure Monitor Agent:
+Download the installation package:
+`wget https://aka.ms/azcmagent -O ~/Install_linux_azcmagent.sh`
+
+Install the connected machine agent.
+`bash ~/Install_linux_azcmagent.sh`
+
+
 
 # Azure
 
