@@ -31,14 +31,14 @@ https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-windows?tabs=azure-
 
 # Raspberry Pi:
 
-Download Raspbian using the Windows installer for SD card:
-https://www.raspberrypi.org/%20downloads/
+*** Turns out that Raspberry Pi is not supported by Azure Monitor and fails on the Linux install scripts. Take two is with Ubuntu on the Raspberry Pi
 
-Before first boot, add a file named "ssh" to the /boot/ partition to enable SSH connections on first start.
+
+# Ubuntu:
 
 Run first boot installs:
-`ssh -l pi 192.1268.0.13`
-default password = raspberry
+`ssh -l ubuntu 192.1268.0.13`
+default password = ubuntu
 
 Update IP address if required:
 `sudo nano /etc/dhcpcd.conf`
@@ -52,22 +52,9 @@ static routers=192.168.0.1
 static domain_name_servers=192.168.0.1
 ```
 
-`sudo raspi-config`
-
-Update Locale settings etc
-
-Enable VNC Viewer interface
-
-Enable SSH interface if its not already
 
 
 
-
-
-   curl https://packages.microsoft.com/config/debian/stretch/multiarch/prod.list > ./microsoft-prod.list
-   sudo cp ./microsoft-prod.list /etc/apt/sources.list.d/
-   curl https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > microsoft.gpg
-   sudo cp ./microsoft.gpg /etc/apt/trusted.gpg.d/
 
 ## Set up the Azure Monitor Agent:
 Download the installation package:
@@ -122,5 +109,5 @@ Subnet = 255.255.0.0
 Default Gateway = 192.168.0.1
 VMware management = 192.168.0.11
 Windows Server = 192.168.0.12
-Raspberry Pi = 192.168.0.13
+Ubuntu Server = 192.168.0.13
 ```
