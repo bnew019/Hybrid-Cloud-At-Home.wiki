@@ -13,14 +13,14 @@ Resources:
 32GB HDD
 
 Install:
-Windows Server 2022 Standard Evaluation (Desktop Experience) x64 8/7/2021
+``Windows Server 2022 Standard Evaluation (Desktop Experience) x64 8/7/2021
 Set up Administrator password
 Make accessible to other computers on the network
 Enable remote desktop
 Configure IPv4 properties for the IP address 192.168.0.12
 Connect on RDP from Windows desktop to 192.168.0.12 using Administrator account
 Download all Windows updates
-
+``
 
 # Raspberry Pi:
 
