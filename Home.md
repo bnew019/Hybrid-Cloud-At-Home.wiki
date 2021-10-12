@@ -53,6 +53,12 @@ static domain_name_servers=192.168.0.1
 Update Locale settings etc
 Enable VNC Viewer interface
 
+# Azure
+
+Closest Region to me that supports Azure Arc is Australia East, lets set up the Resource Group there
+
+
+
 # VMware:
 
 VMware ESXi 6.5 running on HP N54L as hypervisor on which to install Windows Server 2022
