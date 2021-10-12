@@ -82,6 +82,11 @@ Install the connected machine agent:
 
 Closest Region to me that supports Azure Arc is Australia East, lets set up the Resource Group there
 
+Create new Resource Group:
+Name = AzureArc
+Location = Australia East
+
+
 
 
 # VMware:
