@@ -49,7 +49,9 @@ static routers=192.168.0.1
 static domain_name_servers=192.168.0.1
 ```
 
-`sudo raspi-config
+`sudo raspi-config`
+Update Locale settings etc
+Enable VNC Viewer interface
 
 # VMware:
 
