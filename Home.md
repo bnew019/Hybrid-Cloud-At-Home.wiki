@@ -44,9 +44,38 @@ Update IP address if required:
 
 If your Ubuntu cloud instance is provisioned with cloud-init, you’ll need to disable it. To do so create the following file:
 
-`sudo vi /etc/cloud/cloud.cfg.d/99-disable-network-config.cfg`
+`sudo nano /etc/cloud/cloud.cfg.d/99-disable-network-config.cfg`
+
 Copy and paste in the line below
+
 `network: {config: disabled}`
+
+Update the IP address:
+
+`sudo nano /etc/netplan/50-cloud-init.yaml`
+
+Copy and paste in:
+
+```
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    ens3:
+      dhcp4: no
+      addresses:
+        - 192.168.0.13/16
+      gateway4: 192.168.0.1
+      nameservers:
+          addresses: [8.8.8.8, 1.1.1.1]
+```
+
+Reload the IP config:
+
+`sudo netplan apply`
+
+
+
 
 At the bottom, add the following lines, replacing the emboldened names with your own network details:
 
