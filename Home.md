@@ -26,6 +26,9 @@ Connect on RDP from Windows desktop to 192.168.0.12 using Administrator account
 Download all Windows updates
 ```
 
+Install Azure CLI:
+https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-windows?tabs=azure-cli
+
 # Raspberry Pi:
 
 Download Raspbian using the Windows installer for SD card:
