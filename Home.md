@@ -3,16 +3,18 @@ Welcome to the Hybrid-Cloud-At-Home wiki! - This will create a dump of all steps
 
 # Windows Server 2022:
 
-Download from here:
+## Download from here:
 https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2022
 
-Transfer to VMware data store and use to create a new VM
+## Create as a VM:
+Transfer to VMware data store and use as a cdrom to create a new VM on boot
 Resources:
-1 VCPU
+```1 VCPU
 4GB RAM
 32GB HDD
+```
 
-Install:
+## Install:
 ```Windows Server 2022 Standard Evaluation (Desktop Experience) x64 8/7/2021
 Set up Administrator password
 Make accessible to other computers on the network
