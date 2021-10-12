@@ -9,13 +9,15 @@ https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2022
 ## Create as a VM:
 Transfer to VMware data store and use as a cdrom to create a new VM on boot
 Resources:
-```1 VCPU
+```
+1 VCPU
 4GB RAM
 32GB HDD
 ```
 
 ## Install:
-```Windows Server 2022 Standard Evaluation (Desktop Experience) x64 8/7/2021
+```
+Windows Server 2022 Standard Evaluation (Desktop Experience) x64 8/7/2021
 Set up Administrator password
 Make accessible to other computers on the network
 Enable remote desktop
@@ -40,7 +42,8 @@ Update IP address if required:
 
 At the bottom, add the following lines, replacing the emboldened names with your own network details:
 
-```interface wlan0
+```
+interface wlan0
 static ip_address=192.168.0.13/24
 static routers=192.168.0.1
 static domain_name_servers=192.168.0.1
@@ -56,9 +59,10 @@ VMware ESXi 6.5 running on HP N54L as hypervisor on which to install Windows Ser
 
 ## Home network:
 
-```Default Gateway = 192.168.0.1
+```
+Subnet = 255.255.0.0
+Default Gateway = 192.168.0.1
 VMware management = 192.168.0.11
 Windows Server = 192.168.0.12
 Raspberry Pi = 192.168.0.13
-Subnet = 255.255.0.0
 ```
