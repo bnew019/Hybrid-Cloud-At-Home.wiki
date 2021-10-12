@@ -41,7 +41,12 @@ Run first boot installs:
 default password = ubuntu
 
 Update IP address if required:
-`sudo nano /etc/dhcpcd.conf`
+
+If your Ubuntu cloud instance is provisioned with cloud-init, you’ll need to disable it. To do so create the following file:
+
+`sudo vi /etc/cloud/cloud.cfg.d/99-disable-network-config.cfg`
+Copy and paste in the line below
+`network: {config: disabled}`
 
 At the bottom, add the following lines, replacing the emboldened names with your own network details:
 
