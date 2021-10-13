@@ -107,6 +107,10 @@ Install the connected machine agent:
 wget --content-disposition https://aka.ms/dependencyagentlinux -O InstallDependencyAgent-Linux64.bin
 sudo sh InstallDependencyAgent-Linux64.bin -s
 
+Create Log Analytics Workspace in the same Resource Group
+
+
+
 
 # Azure
 
