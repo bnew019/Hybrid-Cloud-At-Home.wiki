@@ -24,6 +24,7 @@ Enable remote desktop
 Configure IPv4 properties for the IP address 192.168.0.12
 Connect on RDP from Windows desktop to 192.168.0.12 using Administrator account
 Download all Windows updates
+Update Timezone
 ```
 
 Install Azure CLI:
