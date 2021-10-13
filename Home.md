@@ -102,6 +102,12 @@ Install the connected machine agent:
 
 
 
+
+
+wget --content-disposition https://aka.ms/dependencyagentlinux -O InstallDependencyAgent-Linux64.bin
+sudo sh InstallDependencyAgent-Linux64.bin -s
+
+
 # Azure
 
 Closest Region to me that supports Azure Arc is Australia East, lets set up the Resource Group there
