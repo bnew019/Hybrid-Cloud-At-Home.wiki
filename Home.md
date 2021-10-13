@@ -110,7 +110,8 @@ sudo sh InstallDependencyAgent-Linux64.bin -s
 Create Log Analytics Workspace in the same Resource Group
 
 
-
+Monitoring > INsights > Enable
+Set it to the new Log Analytics Workspace
 
 # Azure
 
